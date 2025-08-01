@@ -1,0 +1,33 @@
+### - visualiza tudo
+GET http://localhost:5000/api/projects 
+
+### - cria
+POST http://localhost:5000/api/projects
+Content-Type: application/json
+
+{
+    "name": "new"
+}
+
+### - procura
+GET http://localhost:5000/api/projects/10
+
+### - filtro
+GET http://localhost:5000/api/projects/END/name
+
+### - altera
+PATCH http://localhost:5000/api/projects
+Content-type: application/json
+
+{
+    "id" : 3,
+    "name" : "network"
+}
+
+### - deleta
+DELETE http://localhost:5000/api/projects
+Content-Type: application/json
+
+{
+    "id" : 2
+}
